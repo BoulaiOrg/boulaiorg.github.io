@@ -105,6 +105,19 @@ nav a:not([aria-label="Boulai home"]),
   box-shadow: inset 2px 0 #7ca1d2;
 }
 
+/* A restrained marker for the few ideas called out in editorial headings. */
+.site-inline-highlight {
+  padding: 0 .08em;
+  background: #d8e6f4;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.site-inline-highlight--dark {
+  background: rgb(82 123 183 / 32%);
+  color: #fff;
+}
+
 .section-title::after {
   content: "";
   display: block;
