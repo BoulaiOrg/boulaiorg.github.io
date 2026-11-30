@@ -111,6 +111,26 @@
   color: #0b0e14;
 }
 
+.product-hero-data-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0 0;
+  color: #c6d2e0;
+  font-family: 'Barlow', system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.product-hero-data-note span {
+  flex: 0 0 6px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #7fa8de;
+}
+
 .product-data-boundary-intro {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
